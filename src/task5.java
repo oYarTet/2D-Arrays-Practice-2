@@ -6,5 +6,8 @@ void main(){
         mtx[i]+=5;
     }
 
-    stuff.prntmtx(mtx);
+    for(int x : mtx){
+        System.out.print(x+" ");
+    }
+    System.out.println();
 }

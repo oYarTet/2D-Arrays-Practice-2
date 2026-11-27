@@ -4,6 +4,7 @@ void main(){
             {4,0,6},
             {0,8,0}
     };
+    System.out.println();
 
     int cnt = 0;
 

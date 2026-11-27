@@ -5,5 +5,11 @@ void main(){
     };
     System.out.println();
 
-    stuff.prntmtx(mtx);
+    for(int[] x : mtx){
+        for(int y : x){
+            System.out.print(y+" ");
+        }
+        System.out.println();
+    }
+    System.out.println();
 }
